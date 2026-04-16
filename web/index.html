@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Integrity Monitor Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛡️ File Integrity Monitoring Dashboard</h1>
+    <p>Real-time updates from your C backend</p>
+  </header>
+
+  <main>
+    <section class="logs">
+      <h2>Event Logs</h2>
+      <div id="log-box"></div>
+    </section>
+
+    <section class="files">
+      <h2>Monitored Files</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>File Path</th>
+            <th>SHA-256</th>
+            <th>HMAC</th>
+          </tr>
+        </thead>
+        <tbody id="file-table"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 File Integrity Monitor | Built by team SecureBytes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
